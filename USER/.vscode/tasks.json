@@ -1,0 +1,40 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build",
+            "type": "shell",
+            "command": "& \"D:\\Keil5_39\\MDK_539\\UV4\\UV4.exe\"",
+            "args": [
+                "-b",
+                "D:\\103_project\\pet_wate\\USER\\temp.uvprojx",
+                "-t",
+                "Target 1",
+                "-j0"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [],
+            "detail": "Keil 编译任务"
+        },
+        {
+            "label": "Flash",
+            "type": "shell",
+            "command": "& \"D:\\Keil5_39\\MDK_539\\UV4\\UV4.exe\"",
+            "args": [
+                "-f",
+                "D:\\103_project\\pet_wate\\USER\\temp.uvprojx",
+                "-t",
+                "Target 1"
+            ],
+            "group": {
+                "kind": "test",
+                "isDefault": true
+            },
+            "problemMatcher": [],
+            "detail": "Keil 烧录任务"
+        }
+    ]
+}
